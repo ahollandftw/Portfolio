@@ -1,16 +1,11 @@
 [[redirects]]
-  from = "/app-1/*"
-  to = "/app-1/:splat"
+  from = "/onelytics/*"
+  to = "https://onelytics.yourdomain.com/:splat"
   status = 200
 
 [[redirects]]
-  from = "/app-2/*"
-  to = "/app-2/:splat"
-  status = 200
-
-[[redirects]]
-  from = "/app-3/*"
-  to = "/app-3/:splat"
+  from = "/pos/*"
+  to = "https://pos.yourdomain.com/:splat"
   status = 200
 
 [[redirects]]

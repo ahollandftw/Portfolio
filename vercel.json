@@ -1,16 +1,12 @@
 {
   "rewrites": [
     {
-      "source": "/app-1/:path*",
-      "destination": "/app-1/:path*"
+      "source": "/onelytics/:path*",
+      "destination": "https://onelytics.yourdomain.com/:path*"
     },
     {
-      "source": "/app-2/:path*",
-      "destination": "/app-2/:path*"
-    },
-    {
-      "source": "/app-3/:path*",
-      "destination": "/app-3/:path*"
+      "source": "/pos/:path*",
+      "destination": "https://pos.yourdomain.com/:path*"
     },
     {
       "source": "/(.*)",

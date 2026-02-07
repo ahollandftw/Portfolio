@@ -1,20 +1,14 @@
 export const apps = [
   {
     id: 1,
-    name: 'App One',
-    description: 'A powerful analytics dashboard for tracking metrics and performance.',
-    path: '/app-1'
+    name: 'OneLytics',
+    description: 'Production-grade DFS Lineup Optimizer with advanced simulation and projection engines for daily fantasy sports.',
+    path: '/onelytics'
   },
   {
     id: 2,
-    name: 'App Two',
-    description: 'An intuitive project management tool to organize your workflow.',
-    path: '/app-2'
-  },
-  {
-    id: 3,
-    name: 'App Three',
-    description: 'A creative design platform for building beautiful interfaces.',
-    path: '/app-3'
+    name: 'Dasher POS',
+    description: 'Enterprise point-of-sale system with multi-tenancy, inventory management, and comprehensive reporting.',
+    path: '/pos'
   }
 ]
