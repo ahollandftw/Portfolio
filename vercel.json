@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    {
+      "source": "/app-1/:path*",
+      "destination": "/app-1/:path*"
+    },
+    {
+      "source": "/app-2/:path*",
+      "destination": "/app-2/:path*"
+    },
+    {
+      "source": "/app-3/:path*",
+      "destination": "/app-3/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

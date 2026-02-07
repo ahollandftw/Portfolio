@@ -1,0 +1,19 @@
+[[redirects]]
+  from = "/app-1/*"
+  to = "/app-1/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/app-2/*"
+  to = "/app-2/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/app-3/*"
+  to = "/app-3/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
