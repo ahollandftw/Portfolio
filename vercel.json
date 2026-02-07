@@ -2,11 +2,11 @@
   "rewrites": [
     {
       "source": "/onelytics/:path*",
-      "destination": "https://onelytics.yourdomain.com/:path*"
+      "destination": "https://onelytics.aaronholland.dev/:path*"
     },
     {
       "source": "/pos/:path*",
-      "destination": "https://pos.yourdomain.com/:path*"
+      "destination": "https://pos.aaronholland.dev/:path*"
     },
     {
       "source": "/(.*)",
